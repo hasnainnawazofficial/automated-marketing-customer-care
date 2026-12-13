@@ -92,7 +92,7 @@ with st.sidebar:
     st.write("**Project**")
     st.caption("Automated Marketing & Customer Care Platform")
     st.caption("Project Leader: Hasnain Nawaz")
-    st.caption("Roll No: BSM-22-06")
+    st.caption("Roll No: BSM-23-226")
 
 col1, col2 = st.columns([1.25, 0.75])
 with col1:
